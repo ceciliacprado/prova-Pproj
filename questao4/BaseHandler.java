@@ -1,4 +1,4 @@
-package questao3;
+package questao4;
 
 public abstract class BaseHandler implements Handler {
     protected Handler next;

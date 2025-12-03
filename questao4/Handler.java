@@ -1,4 +1,4 @@
-package questao3;
+package questao4;
 
 public interface Handler {
     void setNext(Handler next);
